@@ -2,12 +2,17 @@
 
 A simple, free, open-source gamepad tester for Android. Connect a controller over Bluetooth or USB, press buttons, and see exactly what Android receives.
 
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg" alt="Gamepad Tester screenshot" width="300">
+  <img src="docs/demo.gif" alt="Gamepad Tester demo" width="300">
+</p>
+
 ## Features
 - Live on-screen controller: buttons, D-pad, sticks and triggers light up as you press them
 - Trigger values shown as 0-100%
 - "Last button" and "Last axis" readouts show the raw Android keycode or axis value
 - Live left and right stick values
-- Info panel: device name, vendor/product ID, input sources and axes
+- Collapsible info panel: device name, vendor/product ID, input sources and axes
 - Battery level (Android 12+ only)
 - No ads, no tracking, no network access, no special permissions
 
