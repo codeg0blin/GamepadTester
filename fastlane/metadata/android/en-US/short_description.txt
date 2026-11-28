@@ -1,0 +1,1 @@
+Test gamepad buttons, sticks and triggers with live on-screen feedback

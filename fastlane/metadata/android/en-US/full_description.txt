@@ -1,0 +1,13 @@
+Gamepad Tester shows exactly what your controller sends to Android. Connect a Bluetooth or USB gamepad, press buttons, and watch the on-screen controller respond in real time.
+
+Features:
+- Live controller graphic: buttons, D-pad, sticks and triggers highlight as you use them
+- Trigger pressure shown as 0-100%
+- "Last button" and "Last axis" readouts show the raw Android keycode or axis value, handy for spotting swapped buttons or remapped paddles
+- Live left and right stick values
+- Info panel with device name, vendor and product ID, input sources and axes
+- Battery level where Android reports it (Android 12 and newer)
+
+No ads, no tracking, no network access and no special permissions. Free software under the GPL-3.0 license.
+
+Tip: some controllers have several modes (generic, Xbox, Switch). Only some register as a gamepad on Android, so try another mode if nothing shows up.
