@@ -9,6 +9,11 @@ android {
         includeInBundle = false
     }
 
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
     namespace = "io.github.codeg0blin.gamepadtester"
     compileSdk = 37
 
