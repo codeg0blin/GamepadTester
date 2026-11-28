@@ -1,1 +1,8 @@
-First release.
+First release:
+- Live on-screen controller: buttons, D-pad, sticks and triggers
+- Trigger values shown as 0-100%
+- Raw "Last button" and "Last axis" readouts
+- Live left and right stick values
+- Collapsible info panel: name, vendor/product ID, sources, axes
+- Battery level (Android 12+)
+- Works with Bluetooth and USB controllers
